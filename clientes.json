@@ -1,0 +1,122 @@
+[
+    {
+        "codigo": "C100",
+        "nombre": "María López Torres",
+        "distrito": "Miraflores",
+        "telefono": "987654321"
+    },
+    {
+        "codigo": "C101",
+        "nombre": "Juan Pérez Mendoza",
+        "distrito": "San Isidro",
+        "telefono": "912345678"
+    },
+    {
+        "codigo": "C102",
+        "nombre": "Ana García Ruiz",
+        "distrito": "Surco",
+        "telefono": "934567890"
+    },
+    {
+        "codigo": "C103",
+        "nombre": "Carlos Rodríguez Vega",
+        "distrito": "La Molina",
+        "telefono": "956789012"
+    },
+    {
+        "codigo": "C104",
+        "nombre": "Lucía Castillo Rojas",
+        "distrito": "Barranco",
+        "telefono": "978901234"
+    },
+    {
+        "codigo": "C105",
+        "nombre": "José Fernández Soto",
+        "distrito": "San Miguel",
+        "telefono": "923456789"
+    },
+    {
+        "codigo": "C106",
+        "nombre": "Rosa Mejía Arce",
+        "distrito": "Jesús María",
+        "telefono": "945678901"
+    },
+    {
+        "codigo": "C107",
+        "nombre": "Luis Torres Campos",
+        "distrito": "Lince",
+        "telefono": "967890123"
+    },
+    {
+        "codigo": "C108",
+        "nombre": "Carmen Díaz Prado",
+        "distrito": "Magdalena",
+        "telefono": "989012345"
+    },
+    {
+        "codigo": "C109",
+        "nombre": "Pedro Ruiz Flores",
+        "distrito": "Pueblo Libre",
+        "telefono": "911234567"
+    },
+    {
+        "codigo": "C110",
+        "nombre": "Elena Vargas Quispe",
+        "distrito": "Chorrillos",
+        "telefono": "933456789"
+    },
+    {
+        "codigo": "C111",
+        "nombre": "Roberto Huamán Ponce",
+        "distrito": "Callao",
+        "telefono": "955678901"
+    },
+    {
+        "codigo": "C112",
+        "nombre": "Patricia Navarro León",
+        "distrito": "Comas",
+        "telefono": "977890123"
+    },
+    {
+        "codigo": "C113",
+        "nombre": "Miguel Salazar Cáceres",
+        "distrito": "Los Olivos",
+        "telefono": "922345678"
+    },
+    {
+        "codigo": "C114",
+        "nombre": "Sofía Romero Delgado",
+        "distrito": "San Juan de Lurigancho",
+        "telefono": "944567890"
+    },
+    {
+        "codigo": "C115",
+        "nombre": "Fernando Aguilar Tapia",
+        "distrito": "Ate",
+        "telefono": "966789012"
+    },
+    {
+        "codigo": "C116",
+        "nombre": "Verónica Espinoza Vásquez",
+        "distrito": "Villa María del Triunfo",
+        "telefono": "988901234"
+    },
+    {
+        "codigo": "C117",
+        "nombre": "Ricardo Miranda Carrasco",
+        "distrito": "Villa El Salvador",
+        "telefono": "910123456"
+    },
+    {
+        "codigo": "C118",
+        "nombre": "Daniela Reyna Meléndez",
+        "distrito": "Independencia",
+        "telefono": "932345678"
+    },
+    {
+        "codigo": "C119",
+        "nombre": "Jorge Chávez Villanueva",
+        "distrito": "Rímac",
+        "telefono": "954567890"
+    }
+]

@@ -1,0 +1,122 @@
+[
+    {
+        "codigo": "P200",
+        "nombre": "Arroz Blanco 5kg",
+        "precio": 18.50,
+        "stock": 45
+    },
+    {
+        "codigo": "P201",
+        "nombre": "Azúcar Rubia 2kg",
+        "precio": 8.20,
+        "stock": 60
+    },
+    {
+        "codigo": "P202",
+        "nombre": "Aceite Vegetal 1L",
+        "precio": 12.90,
+        "stock": 38
+    },
+    {
+        "codigo": "P203",
+        "nombre": "Fideos Spaghetti 500g",
+        "precio": 3.70,
+        "stock": 75
+    },
+    {
+        "codigo": "P204",
+        "nombre": "Atún en Lata 170g",
+        "precio": 5.50,
+        "stock": 52
+    },
+    {
+        "codigo": "P205",
+        "nombre": "Leche Entera 1L",
+        "precio": 4.30,
+        "stock": 80
+    },
+    {
+        "codigo": "P206",
+        "nombre": "Pan de Mesa Bolsa",
+        "precio": 2.80,
+        "stock": 90
+    },
+    {
+        "codigo": "P207",
+        "nombre": "Huevos de Gallina 30u",
+        "precio": 16.00,
+        "stock": 35
+    },
+    {
+        "codigo": "P208",
+        "nombre": "Sal de Mesa 1kg",
+        "precio": 2.20,
+        "stock": 65
+    },
+    {
+        "codigo": "P209",
+        "nombre": "Café Molido 250g",
+        "precio": 9.70,
+        "stock": 40
+    },
+    {
+        "codigo": "P210",
+        "nombre": "Harina de Trigo 1kg",
+        "precio": 3.90,
+        "stock": 55
+    },
+    {
+        "codigo": "P211",
+        "nombre": "Vinagre de Vino 500ml",
+        "precio": 4.10,
+        "stock": 48
+    },
+    {
+        "codigo": "P212",
+        "nombre": "Salsa de Soya 750ml",
+        "precio": 6.80,
+        "stock": 32
+    },
+    {
+        "codigo": "P213",
+        "nombre": "Galletas de Avena Paquete",
+        "precio": 5.20,
+        "stock": 70
+    },
+    {
+        "codigo": "P214",
+        "nombre": "Jabón de Lavar 500g",
+        "precio": 3.50,
+        "stock": 85
+    },
+    {
+        "codigo": "P215",
+        "nombre": "Detergente en Polvo 1kg",
+        "precio": 9.30,
+        "stock": 42
+    },
+    {
+        "codigo": "P216",
+        "nombre": "Papel Higiénico 12u",
+        "precio": 14.60,
+        "stock": 36
+    },
+    {
+        "codigo": "P217",
+        "nombre": "Servilletas de Papel Paquete",
+        "precio": 4.40,
+        "stock": 62
+    },
+    {
+        "codigo": "P218",
+        "nombre": "Agua Embotellada 5L",
+        "precio": 7.90,
+        "stock": 50
+    },
+    {
+        "codigo": "P219",
+        "nombre": "Gaseosa 2.5L",
+        "precio": 5.80,
+        "stock": 78
+    }
+]
